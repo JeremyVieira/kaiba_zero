@@ -51,6 +51,5 @@ runs/**/*.png
 *.ckpt
 *.pth
 
-# Large binary assets
-ygopro/ocgcore.dll
-ygopro/cards.cdb
+# YGOPro engine binaries and Lua scripts (large, redistributed separately)
+ygopro/
