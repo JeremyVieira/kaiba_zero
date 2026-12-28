@@ -35,6 +35,20 @@ python -m kaiba_zero development-evaluate `
 python -m pytest tests/
 ```
 
+## Engine setup
+
+The real OCG engine binaries (`ocgcore.dll`, `cards.cdb`) are not committed to git.
+Place them in `ygopro/` before running any command:
+
+```
+ygopro/
+  ocgcore.dll
+  cards.cdb
+  script/          # Lua scripts (optional, for full engine support)
+```
+
+Without `ocgcore.dll`, `python -m kaiba_zero` will fail to initialize the engine bridge.
+
 ## Core ideas
 
 | Idea | What it means |
