@@ -1,0 +1,37 @@
+{
+  "decks": [
+    {
+      "archetype": "Elfnote",
+      "name": "Elfnote",
+      "path": "elfnote.ydk",
+      "role": "training",
+      "sha256": "03aa1a430521b36e626c96c4d8b402197a94dc73005432326c7aa7a0779c44eb"
+    },
+    {
+      "archetype": "Blitzclique",
+      "name": "Blitzclique",
+      "path": "development/blitzclique.ydk",
+      "role": "development",
+      "sha256": "1a1820ec73de93e8a82910f51c6106636a42ae75cd1b1344679590da319dfc35"
+    },
+    {
+      "archetype": "Invoked",
+      "name": "Invoked",
+      "path": "heldout/invoked.ydk",
+      "role": "heldout",
+      "sha256": "6f519abe0cacd2565cac29f9907289b6650113f7d358a7afcf6518d394841ede"
+    },
+    {
+      "archetype": "Phantom Knights",
+      "name": "Phantom Knights",
+      "path": "heldout/phantom-knights.ydk",
+      "role": "heldout",
+      "sha256": "810ea1076eaa4c478af9d731dc61304da925dcb104a02ec596a38dfa4aada6ba"
+    }
+  ],
+  "format_identifier": "yugioh-ai-tcg-2026-10-19-v1",
+  "format_sha256": "968a4d15065f39f7919e990a96a1c04cab23ef96f47f4b4edc7d87327339b530",
+  "name": "tcg-2026-12",
+  "schema": "yugioh-ai-deck-pool-v1",
+  "version": "2026-12-v1"
+}

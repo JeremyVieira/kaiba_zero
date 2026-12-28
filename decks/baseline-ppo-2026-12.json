@@ -1,0 +1,35 @@
+{
+  "deck_pool": {
+    "path": "pool-2026-12.json",
+    "sha256": "c7d7e39f222c3e10b67b5e42da2e55f78cb35b6b37f775c25d423b479e5b739c"
+  },
+  "format": {
+    "path": "../formats/tcg-2026-10-19.json",
+    "sha256": "968a4d15065f39f7919e990a96a1c04cab23ef96f47f4b4edc7d87327339b530"
+  },
+  "name": "tcg-ppo-baseline",
+  "opponent_policies": [
+    "self-play",
+    "random",
+    "pass"
+  ],
+  "roles": {
+    "development": "Blitzclique",
+    "training": "Elfnote"
+  },
+  "schema": "yugioh-ai-experiment-v1",
+  "seeds": {
+    "base": 20261207,
+    "offsets": {
+      "evaluation": 1000000,
+      "training": 0
+    }
+  },
+  "training": {
+    "iterations": 1000,
+    "learning_rate": 0.0003,
+    "rollout_episodes": 32,
+    "lr_decay_steps": 1000
+  },
+  "version": "2026-12-v1"
+}

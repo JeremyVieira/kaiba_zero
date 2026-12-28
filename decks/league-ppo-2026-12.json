@@ -1,0 +1,46 @@
+{
+  "deck_pool": {
+    "path": "pool-2026-12.json",
+    "sha256": "c7d7e39f222c3e10b67b5e42da2e55f78cb35b6b37f775c25d423b479e5b739c"
+  },
+  "format": {
+    "path": "../formats/tcg-2026-10-19.json",
+    "sha256": "968a4d15065f39f7919e990a96a1c04cab23ef96f47f4b4edc7d87327339b530"
+  },
+  "league_checkpoints": [
+    {
+      "path": "../runs/frozen-update-50/tcg-ppo-baseline.pt",
+      "sha256": "42f03fe221386a4f8f5482090eb1f1c97fd7bcfc8f4209cb8d1d3e71f09d474d"
+    },
+    {
+      "path": "../runs/frozen-final-update-1000/tcg-ppo-baseline.pt",
+      "sha256": "e2288f1a0e3f9d10064c1bad21280449606ef4d89a01844451970442be9aa2d8"
+    }
+  ],
+  "name": "tcg-ppo-league",
+  "opponent_policies": [
+    "self-play",
+    "random",
+    "pass"
+  ],
+  "roles": {
+    "development": "Blitzclique",
+    "training": "Elfnote"
+  },
+  "schema": "yugioh-ai-experiment-v1",
+  "seeds": {
+    "base": 20261207,
+    "offsets": {
+      "evaluation": 1000000,
+      "training": 0
+    }
+  },
+  "training": {
+    "iterations": 1000,
+    "learning_rate": 0.0003,
+    "rollout_episodes": 32,
+    "rollout_workers": 16,
+    "checkpoint_every": 50
+  },
+  "version": "2026-12-v1"
+}

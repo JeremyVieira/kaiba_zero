@@ -1,0 +1,56 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+
+# Pytest cache
+.pytest_cache/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Temporary / scratch files
+*.tmp
+*.temp
+*.bak
+*~
+*.swp
+*.swo
+
+# Training outputs and model checkpoints (large binaries - do not commit)
+runs/*.pt
+runs/*.json
+runs/*.jsonl
+runs/*.png
+runs/**/*.pt
+runs/**/*.json
+runs/**/*.jsonl
+runs/**/*.png
+*.ckpt
+*.pth
+
+# Large binary assets
+ygopro/ocgcore.dll
+ygopro/cards.cdb

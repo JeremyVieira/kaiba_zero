@@ -1,0 +1,2323 @@
+{
+  "schema": "yugioh-ai-format-v1",
+  "identifier": "yugioh-ai-tcg-2026-10-19-v1",
+  "effective_date": "2026-10-19",
+  "card_pool": "ygopro-core-cards-v1",
+  "source": {
+    "repository": "https://github.com/DawnbrandBots/yaml-yugi-limit-regulation",
+    "commit": "de7b6e88c048cf51824058b5d7009a09c80b02c7",
+    "path": "data/tcg/2026-10-19.raw.json",
+    "sha256": "83d6d21980c76e07e5c34ac4bfd361b623ff8498d2510ca474b446b29182fa11",
+    "card_mapping_repository": "https://github.com/DawnbrandBots/yaml-yugi",
+    "card_mapping_commit": "b7178a2ac3c3af60e7596afec6c772f674fff2cd",
+    "card_mapping_path": "cards.json",
+    "card_mapping_sha256": "4068591446fd2542b16ce5c621dcf1fa20fd3e9e5355b9bec92a1711da87c554",
+    "card_mapping_url": "https://dawnbrandbots.github.io/yaml-yugi/cards.json"
+  },
+  "restrictions": [
+    {
+      "konami_id": 4023,
+      "name": "Right Leg of the Forbidden One",
+      "limit": 1,
+      "passcodes": [
+        8124921
+      ],
+      "local_name": "被封印者的右足"
+    },
+    {
+      "konami_id": 4024,
+      "name": "Left Leg of the Forbidden One",
+      "limit": 1,
+      "passcodes": [
+        44519536
+      ],
+      "local_name": "被封印者的左足"
+    },
+    {
+      "konami_id": 4025,
+      "name": "Right Arm of the Forbidden One",
+      "limit": 1,
+      "passcodes": [
+        70903634
+      ],
+      "local_name": "被封印者的右腕"
+    },
+    {
+      "konami_id": 4026,
+      "name": "Left Arm of the Forbidden One",
+      "limit": 1,
+      "passcodes": [
+        7902349
+      ],
+      "local_name": "被封印者的左腕"
+    },
+    {
+      "konami_id": 4027,
+      "name": "Exodia the Forbidden One",
+      "limit": 1,
+      "passcodes": [
+        33396948
+      ],
+      "local_name": "被封印的艾克佐迪亚"
+    },
+    {
+      "konami_id": 4426,
+      "name": "Cyber-Stein",
+      "limit": 0,
+      "passcodes": [
+        69015963
+      ],
+      "local_name": "恶魔科学怪人"
+    },
+    {
+      "konami_id": 4678,
+      "name": "Harpie's Feather Duster",
+      "limit": 1,
+      "passcodes": [
+        18144506
+      ],
+      "local_name": "鹰身女妖的羽毛扫"
+    },
+    {
+      "konami_id": 4812,
+      "name": "Graceful Charity",
+      "limit": 0,
+      "passcodes": [
+        79571449
+      ],
+      "local_name": "天使的施舍"
+    },
+    {
+      "konami_id": 4821,
+      "name": "Card Destruction",
+      "limit": 1,
+      "passcodes": [
+        72892473
+      ],
+      "local_name": "手札抹杀"
+    },
+    {
+      "konami_id": 4842,
+      "name": "Monster Reborn",
+      "limit": 1,
+      "passcodes": [
+        83764718
+      ],
+      "local_name": "死者苏生"
+    },
+    {
+      "konami_id": 4844,
+      "name": "Pot of Greed",
+      "limit": 0,
+      "passcodes": [
+        55144522
+      ],
+      "local_name": "强欲之壶"
+    },
+    {
+      "konami_id": 4851,
+      "name": "Ultimate Offering",
+      "limit": 0,
+      "passcodes": [
+        80604091
+      ],
+      "local_name": "血之代偿"
+    },
+    {
+      "konami_id": 4861,
+      "name": "Solemn Judgment",
+      "limit": 1,
+      "passcodes": [
+        41420027
+      ],
+      "local_name": "神之宣告"
+    },
+    {
+      "konami_id": 4885,
+      "name": "Last Will",
+      "limit": 0,
+      "passcodes": [
+        85602018
+      ],
+      "local_name": "遗言状"
+    },
+    {
+      "konami_id": 4891,
+      "name": "Heavy Storm",
+      "limit": 0,
+      "passcodes": [
+        19613556
+      ],
+      "local_name": "大风暴"
+    },
+    {
+      "konami_id": 4900,
+      "name": "Confiscation",
+      "limit": 0,
+      "passcodes": [
+        17375316
+      ],
+      "local_name": "收押"
+    },
+    {
+      "konami_id": 4901,
+      "name": "Delinquent Duo",
+      "limit": 0,
+      "passcodes": [
+        44763025
+      ],
+      "local_name": "爱恶作剧的双子恶魔"
+    },
+    {
+      "konami_id": 4907,
+      "name": "The Forceful Sentry",
+      "limit": 0,
+      "passcodes": [
+        42829885
+      ],
+      "local_name": "强引的番兵"
+    },
+    {
+      "konami_id": 4910,
+      "name": "Giant Trunade",
+      "limit": 0,
+      "passcodes": [
+        42703248
+      ],
+      "local_name": "飓风"
+    },
+    {
+      "konami_id": 4911,
+      "name": "Painful Choice",
+      "limit": 0,
+      "passcodes": [
+        74191942
+      ],
+      "local_name": "苦涩的选择"
+    },
+    {
+      "konami_id": 4960,
+      "name": "Imperial Order",
+      "limit": 0,
+      "passcodes": [
+        61740673
+      ],
+      "local_name": "王宫的敕命"
+    },
+    {
+      "konami_id": 5008,
+      "name": "Anti-Spell Fragrance",
+      "limit": 0,
+      "passcodes": [
+        58921041
+      ],
+      "local_name": "魔封的芳香"
+    },
+    {
+      "konami_id": 5123,
+      "name": "Card of Safe Return",
+      "limit": 0,
+      "passcodes": [
+        57953380
+      ],
+      "local_name": "生还的宝札"
+    },
+    {
+      "konami_id": 5127,
+      "name": "Cold Wave",
+      "limit": 0,
+      "passcodes": [
+        60682203
+      ],
+      "local_name": "大寒波"
+    },
+    {
+      "konami_id": 5236,
+      "name": "Foolish Burial",
+      "limit": 1,
+      "passcodes": [
+        81439173
+      ],
+      "local_name": "愚蠢的埋葬"
+    },
+    {
+      "konami_id": 5247,
+      "name": "Jowgen the Spiritualist",
+      "limit": 0,
+      "passcodes": [
+        41855169
+      ],
+      "local_name": "升灵术师 奘玄"
+    },
+    {
+      "konami_id": 5328,
+      "name": "Reinforcement of the Army",
+      "limit": 1,
+      "passcodes": [
+        32807846
+      ],
+      "local_name": "增援"
+    },
+    {
+      "konami_id": 5371,
+      "name": "Fiber Jar",
+      "limit": 0,
+      "passcodes": [
+        78706415
+      ],
+      "local_name": "纤维壶"
+    },
+    {
+      "konami_id": 5389,
+      "name": "Smoke Grenade of the Thief",
+      "limit": 0,
+      "passcodes": [
+        63789924
+      ],
+      "local_name": "盗贼的烟玉"
+    },
+    {
+      "konami_id": 5399,
+      "name": "Royal Oppression",
+      "limit": 0,
+      "passcodes": [
+        93016201
+      ],
+      "local_name": "王宫的弹压"
+    },
+    {
+      "konami_id": 5406,
+      "name": "Last Turn",
+      "limit": 0,
+      "passcodes": [
+        28566710
+      ],
+      "local_name": "最终一战！"
+    },
+    {
+      "konami_id": 5446,
+      "name": "Trap Dustshoot",
+      "limit": 0,
+      "passcodes": [
+        64697231
+      ],
+      "local_name": "滑槽"
+    },
+    {
+      "konami_id": 5474,
+      "name": "Toon Table of Contents",
+      "limit": 1,
+      "passcodes": [
+        89997728
+      ],
+      "local_name": "卡通目录"
+    },
+    {
+      "konami_id": 5530,
+      "name": "Reasoning",
+      "limit": 1,
+      "passcodes": [
+        58577036
+      ],
+      "local_name": "名推理"
+    },
+    {
+      "konami_id": 5537,
+      "name": "Terraforming",
+      "limit": 1,
+      "passcodes": [
+        73628505
+      ],
+      "local_name": "星球改造"
+    },
+    {
+      "konami_id": 5576,
+      "name": "Card of Demise",
+      "limit": 1,
+      "passcodes": [
+        59750328
+      ],
+      "local_name": "削命的宝札"
+    },
+    {
+      "konami_id": 5594,
+      "name": "Spell Canceller",
+      "limit": 0,
+      "passcodes": [
+        84636823
+      ],
+      "local_name": "魔法抵消器"
+    },
+    {
+      "konami_id": 5605,
+      "name": "Kaiser Colosseum",
+      "limit": 0,
+      "passcodes": [
+        35059553
+      ],
+      "local_name": "皇帝斗技场"
+    },
+    {
+      "konami_id": 5622,
+      "name": "Rivalry of Warlords",
+      "limit": 0,
+      "passcodes": [
+        90846359
+      ],
+      "local_name": "群雄割据"
+    },
+    {
+      "konami_id": 5657,
+      "name": "Magical Scientist",
+      "limit": 0,
+      "passcodes": [
+        34206604
+      ],
+      "local_name": "魔导科学家"
+    },
+    {
+      "konami_id": 5671,
+      "name": "Mass Driver",
+      "limit": 0,
+      "passcodes": [
+        34906152
+      ],
+      "local_name": "质量加速器"
+    },
+    {
+      "konami_id": 5724,
+      "name": "Butterfly Dagger - Elma",
+      "limit": 0,
+      "passcodes": [
+        69243953
+      ],
+      "local_name": "蝶之短剑-回音"
+    },
+    {
+      "konami_id": 5740,
+      "name": "Skill Drain",
+      "limit": 1,
+      "passcodes": [
+        82732705
+      ],
+      "local_name": "技能抽取"
+    },
+    {
+      "konami_id": 5788,
+      "name": "Final Countdown",
+      "limit": 1,
+      "passcodes": [
+        95308449
+      ],
+      "local_name": "终焉的倒计时"
+    },
+    {
+      "konami_id": 5868,
+      "name": "Victory Dragon",
+      "limit": 0,
+      "passcodes": [
+        44910027
+      ],
+      "local_name": "胜利龙"
+    },
+    {
+      "konami_id": 5906,
+      "name": "Dimension Fusion",
+      "limit": 0,
+      "passcodes": [
+        23557835
+      ],
+      "local_name": "次元融合"
+    },
+    {
+      "konami_id": 5916,
+      "name": "Self-Destruct Button",
+      "limit": 0,
+      "passcodes": [
+        57585212
+      ],
+      "local_name": "自爆开关"
+    },
+    {
+      "konami_id": 5945,
+      "name": "Sixth Sense",
+      "limit": 0,
+      "passcodes": [
+        3280747
+      ],
+      "local_name": "第六感"
+    },
+    {
+      "konami_id": 5980,
+      "name": "Monster Gate",
+      "limit": 1,
+      "passcodes": [
+        43040603
+      ],
+      "local_name": "怪兽之门"
+    },
+    {
+      "konami_id": 6078,
+      "name": "Return from the Different Dimension",
+      "limit": 0,
+      "passcodes": [
+        27174286
+      ],
+      "local_name": "来自异次元的归还"
+    },
+    {
+      "konami_id": 6161,
+      "name": "Gold Sarcophagus",
+      "limit": 1,
+      "passcodes": [
+        75500286
+      ],
+      "local_name": "封印之黄金柜"
+    },
+    {
+      "konami_id": 6444,
+      "name": "Magical Explosion",
+      "limit": 1,
+      "passcodes": [
+        32723153
+      ],
+      "local_name": "魔力爆发"
+    },
+    {
+      "konami_id": 6654,
+      "name": "Dandylion",
+      "limit": 0,
+      "passcodes": [
+        15341821
+      ],
+      "local_name": "蒲公英狮"
+    },
+    {
+      "konami_id": 6883,
+      "name": "Barrier Statue of the Torrent",
+      "limit": 0,
+      "passcodes": [
+        10963799
+      ],
+      "local_name": "豪雨之结界像"
+    },
+    {
+      "konami_id": 6884,
+      "name": "Barrier Statue of the Inferno",
+      "limit": 0,
+      "passcodes": [
+        47961808
+      ],
+      "local_name": "业火之结界像"
+    },
+    {
+      "konami_id": 6885,
+      "name": "Barrier Statue of the Stormwinds",
+      "limit": 0,
+      "passcodes": [
+        73356503
+      ],
+      "local_name": "烈风之结界像"
+    },
+    {
+      "konami_id": 6886,
+      "name": "Barrier Statue of the Drought",
+      "limit": 0,
+      "passcodes": [
+        19740112
+      ],
+      "local_name": "干旱之结界像"
+    },
+    {
+      "konami_id": 6901,
+      "name": "Instant Fusion",
+      "limit": 1,
+      "passcodes": [
+        1845204
+      ],
+      "local_name": "简易融合"
+    },
+    {
+      "konami_id": 6904,
+      "name": "Chain Strike",
+      "limit": 1,
+      "passcodes": [
+        91623717
+      ],
+      "local_name": "连锁爆击"
+    },
+    {
+      "konami_id": 7386,
+      "name": "Grinder Golem",
+      "limit": 0,
+      "passcodes": [
+        75732622
+      ],
+      "local_name": "拷问巨人"
+    },
+    {
+      "konami_id": 7405,
+      "name": "Fossil Dyna Pachycephalo",
+      "limit": 0,
+      "passcodes": [
+        42009836
+      ],
+      "local_name": "化石恐龙 肿头龙"
+    },
+    {
+      "konami_id": 7601,
+      "name": "Substitoad",
+      "limit": 1,
+      "passcodes": [
+        20663556
+      ],
+      "local_name": "交换蛙"
+    },
+    {
+      "konami_id": 7652,
+      "name": "Summon Limit",
+      "limit": 0,
+      "passcodes": [
+        23516703
+      ],
+      "local_name": "召唤限制器"
+    },
+    {
+      "konami_id": 7916,
+      "name": "Secret Village of the Spellcasters",
+      "limit": 0,
+      "passcodes": [
+        68462976
+      ],
+      "local_name": "魔法族之里"
+    },
+    {
+      "konami_id": 7934,
+      "name": "Gozen Match",
+      "limit": 0,
+      "passcodes": [
+        53334471
+      ],
+      "local_name": "御前试合"
+    },
+    {
+      "konami_id": 7969,
+      "name": "Naturia Beast",
+      "limit": 0,
+      "passcodes": [
+        33198837
+      ],
+      "local_name": "自然兽"
+    },
+    {
+      "konami_id": 8085,
+      "name": "Tempest Magician",
+      "limit": 0,
+      "passcodes": [
+        63101919
+      ],
+      "local_name": "暴风魔术师"
+    },
+    {
+      "konami_id": 8102,
+      "name": "Naturia Rosewhip",
+      "limit": 0,
+      "passcodes": [
+        61049315
+      ],
+      "local_name": "自然蔷薇鞭"
+    },
+    {
+      "konami_id": 8159,
+      "name": "Phoenixian Cluster Amaryllis",
+      "limit": 0,
+      "passcodes": [
+        23558733
+      ],
+      "local_name": "凤凰石蒜花"
+    },
+    {
+      "konami_id": 8197,
+      "name": "One for One",
+      "limit": 1,
+      "passcodes": [
+        2295440
+      ],
+      "local_name": "一对一"
+    },
+    {
+      "konami_id": 8283,
+      "name": "Archlord Kristya",
+      "limit": 0,
+      "passcodes": [
+        59509952
+      ],
+      "local_name": "大天使 克里斯提亚"
+    },
+    {
+      "konami_id": 8318,
+      "name": "Fishborg Blaster",
+      "limit": 0,
+      "passcodes": [
+        93369354
+      ],
+      "local_name": "电子鱼人-枪手"
+    },
+    {
+      "konami_id": 8334,
+      "name": "XX-Saber Gottoms",
+      "limit": 0,
+      "passcodes": [
+        52352005
+      ],
+      "local_name": "XX-剑士 加特姆士"
+    },
+    {
+      "konami_id": 8440,
+      "name": "Level Eater",
+      "limit": 0,
+      "passcodes": [
+        57421866
+      ],
+      "local_name": "等级偷窃虫"
+    },
+    {
+      "konami_id": 8472,
+      "name": "Djinn Releaser of Rituals",
+      "limit": 0,
+      "passcodes": [
+        8903700
+      ],
+      "local_name": "仪式魔人 解放者"
+    },
+    {
+      "konami_id": 8515,
+      "name": "Appointer of the Red Lotus",
+      "limit": 0,
+      "passcodes": [
+        43262273
+      ],
+      "local_name": "红莲之指名者"
+    },
+    {
+      "konami_id": 8602,
+      "name": "Gateway of the Six",
+      "limit": 1,
+      "passcodes": [
+        27970830
+      ],
+      "local_name": "六武之门"
+    },
+    {
+      "konami_id": 8732,
+      "name": "Trishula, Dragon of the Ice Barrier",
+      "limit": 0,
+      "passcodes": [
+        52687916
+      ],
+      "local_name": "冰结界之龙 三叉龙"
+    },
+    {
+      "konami_id": 8733,
+      "name": "The Tyrant Neptune",
+      "limit": 0,
+      "passcodes": [
+        88071625
+      ],
+      "local_name": "暴君海王星"
+    },
+    {
+      "konami_id": 8809,
+      "name": "Ronintoadin",
+      "limit": 0,
+      "passcodes": [
+        1357146
+      ],
+      "local_name": "粹蛙"
+    },
+    {
+      "konami_id": 8823,
+      "name": "Infernity Launcher",
+      "limit": 1,
+      "passcodes": [
+        66957584
+      ],
+      "local_name": "永火炮"
+    },
+    {
+      "konami_id": 8824,
+      "name": "Into the Void",
+      "limit": 1,
+      "passcodes": [
+        93946239
+      ],
+      "local_name": "无之炼狱"
+    },
+    {
+      "konami_id": 9153,
+      "name": "Vanity's Emptiness",
+      "limit": 0,
+      "passcodes": [
+        5851097
+      ],
+      "local_name": "虚无空间"
+    },
+    {
+      "konami_id": 9279,
+      "name": "Droll & Lock Bird",
+      "limit": 1,
+      "passcodes": [
+        94145021
+      ],
+      "local_name": "小丑与锁鸟"
+    },
+    {
+      "konami_id": 9350,
+      "name": "Divine Wind of Mist Valley",
+      "limit": 1,
+      "passcodes": [
+        15854426
+      ],
+      "local_name": "霞之谷的神风"
+    },
+    {
+      "konami_id": 9455,
+      "name": "Maxx \"C\"",
+      "limit": 0,
+      "passcodes": [
+        23434538
+      ],
+      "local_name": "增殖的G"
+    },
+    {
+      "konami_id": 9554,
+      "name": "T.G. Hyper Librarian",
+      "limit": 1,
+      "passcodes": [
+        90953320
+      ],
+      "local_name": "科技属 超图书馆员"
+    },
+    {
+      "konami_id": 9742,
+      "name": "Wind-Up Hunter",
+      "limit": 0,
+      "passcodes": [
+        16923472
+      ],
+      "local_name": "发条猎人"
+    },
+    {
+      "konami_id": 9778,
+      "name": "One Day of Peace",
+      "limit": 1,
+      "passcodes": [
+        33782437
+      ],
+      "local_name": "一时休战"
+    },
+    {
+      "konami_id": 9821,
+      "name": "Lavalval Chain",
+      "limit": 0,
+      "passcodes": [
+        34086406
+      ],
+      "local_name": "熔岩谷锁链龙"
+    },
+    {
+      "konami_id": 9822,
+      "name": "Daigusto Emeral",
+      "limit": 1,
+      "passcodes": [
+        581014
+      ],
+      "local_name": "大薰风骑士 翠玉"
+    },
+    {
+      "konami_id": 9860,
+      "name": "Number 16: Shock Master",
+      "limit": 0,
+      "passcodes": [
+        54719828
+      ],
+      "local_name": "No.16 色之支配者"
+    },
+    {
+      "konami_id": 9957,
+      "name": "Eclipse Wyvern",
+      "limit": 0,
+      "passcodes": [
+        51858306
+      ],
+      "local_name": "日食翼龙"
+    },
+    {
+      "konami_id": 9963,
+      "name": "Superdreadnought Rail Cannon Gustav Max",
+      "limit": 1,
+      "passcodes": [
+        56910167
+      ],
+      "local_name": "超重型炮塔列车 古斯塔夫最大炮"
+    },
+    {
+      "konami_id": 10001,
+      "name": "Gem-Knight Master Diamond",
+      "limit": 1,
+      "passcodes": [
+        39512984
+      ],
+      "local_name": "宝石骑士王·辉钻"
+    },
+    {
+      "konami_id": 10007,
+      "name": "Evilswarm Ouroboros",
+      "limit": 0,
+      "passcodes": [
+        38273745
+      ],
+      "local_name": "入魔邪龙 乌洛波洛斯"
+    },
+    {
+      "konami_id": 10216,
+      "name": "Number 40: Gimmick Puppet of Strings",
+      "limit": 1,
+      "passcodes": [
+        75433814
+      ],
+      "local_name": "No.40 机关傀儡-天堂弦乐手"
+    },
+    {
+      "konami_id": 10332,
+      "name": "Bahamut Shark",
+      "limit": 0,
+      "passcodes": [
+        440556
+      ],
+      "local_name": "龙神鲨"
+    },
+    {
+      "konami_id": 10354,
+      "name": "Abyss Dweller",
+      "limit": 0,
+      "passcodes": [
+        21044178
+      ],
+      "local_name": "深渊的潜伏者"
+    },
+    {
+      "konami_id": 10480,
+      "name": "Number 42: Galaxy Tomahawk",
+      "limit": 0,
+      "passcodes": [
+        10389142
+      ],
+      "local_name": "No.42 星舰·银河战斧鹰"
+    },
+    {
+      "konami_id": 10537,
+      "name": "King of the Feral Imps",
+      "limit": 0,
+      "passcodes": [
+        11398059
+      ],
+      "local_name": "精怪王"
+    },
+    {
+      "konami_id": 10695,
+      "name": "Gimmick Puppet Nightmare",
+      "limit": 0,
+      "passcodes": [
+        55204071
+      ],
+      "local_name": "机关傀儡-梦魇"
+    },
+    {
+      "konami_id": 10992,
+      "name": "Obedience Schooled",
+      "limit": 1,
+      "passcodes": [
+        72537897
+      ],
+      "local_name": "魔兽的怀柔"
+    },
+    {
+      "konami_id": 11011,
+      "name": "Beelze of the Diabolic Dragons",
+      "limit": 0,
+      "passcodes": [
+        34408491
+      ],
+      "local_name": "魔王龙 蝇王"
+    },
+    {
+      "konami_id": 11015,
+      "name": "Number C40: Gimmick Puppet of Dark Strings",
+      "limit": 1,
+      "passcodes": [
+        69170557
+      ],
+      "local_name": "混沌No.40 机关傀儡-魔界弦乐手"
+    },
+    {
+      "konami_id": 11159,
+      "name": "Soul Charge",
+      "limit": 0,
+      "passcodes": [
+        54447022
+      ],
+      "local_name": "灵魂补充"
+    },
+    {
+      "konami_id": 11195,
+      "name": "Artifact Scythe",
+      "limit": 0,
+      "passcodes": [
+        20292186
+      ],
+      "local_name": "古遗物-死镰"
+    },
+    {
+      "konami_id": 11296,
+      "name": "Number 86: Heroic Champion - Rhongomyniad",
+      "limit": 0,
+      "passcodes": [
+        63504681
+      ],
+      "local_name": "No.86 英豪冠军 击灭枪王"
+    },
+    {
+      "konami_id": 11384,
+      "name": "Herald of the Arc Light",
+      "limit": 0,
+      "passcodes": [
+        79606837
+      ],
+      "local_name": "虹光之宣告者"
+    },
+    {
+      "konami_id": 11408,
+      "name": "Naturia Sacred Tree",
+      "limit": 1,
+      "passcodes": [
+        3734202
+      ],
+      "local_name": "自然的神星树"
+    },
+    {
+      "konami_id": 11518,
+      "name": "Outer Entity Azathot",
+      "limit": 0,
+      "passcodes": [
+        34945480
+      ],
+      "local_name": "外神 阿撒托斯"
+    },
+    {
+      "konami_id": 11651,
+      "name": "Number 95: Galaxy-Eyes Dark Matter Dragon",
+      "limit": 0,
+      "passcodes": [
+        58820923
+      ],
+      "local_name": "No.95 银河眼暗物质龙"
+    },
+    {
+      "konami_id": 11840,
+      "name": "Brilliant Fusion",
+      "limit": 1,
+      "passcodes": [
+        7394770
+      ],
+      "local_name": "明亮融合"
+    },
+    {
+      "konami_id": 11851,
+      "name": "Chicken Game",
+      "limit": 1,
+      "passcodes": [
+        67616300
+      ],
+      "local_name": "试胆竞速"
+    },
+    {
+      "konami_id": 11932,
+      "name": "Number S0: Utopic ZEXAL",
+      "limit": 0,
+      "passcodes": [
+        52653092
+      ],
+      "local_name": "闪光No.0 霍普·异热同心"
+    },
+    {
+      "konami_id": 12070,
+      "name": "PSY-Framegear Gamma",
+      "limit": 1,
+      "passcodes": [
+        38814750
+      ],
+      "local_name": "PSY骨架装备·γ"
+    },
+    {
+      "konami_id": 12074,
+      "name": "PSY-Framelord Omega",
+      "limit": 0,
+      "passcodes": [
+        74586817
+      ],
+      "local_name": "PSY骨架王·Ω"
+    },
+    {
+      "konami_id": 12080,
+      "name": "Hot Red Dragon Archfiend King Calamity",
+      "limit": 0,
+      "passcodes": [
+        62242678
+      ],
+      "local_name": "琰魔龙王 红莲魔·厄"
+    },
+    {
+      "konami_id": 12108,
+      "name": "Beatrice, Lady of the Eternal",
+      "limit": 0,
+      "passcodes": [
+        27552504
+      ],
+      "local_name": "永远的淑女 贝阿特丽切"
+    },
+    {
+      "konami_id": 12258,
+      "name": "Phantasmal Lord Ultimitl Bishbaalkin",
+      "limit": 0,
+      "passcodes": [
+        90884403
+      ],
+      "local_name": "究极幻神 奥特美特尔·比希巴尔金"
+    },
+    {
+      "konami_id": 12302,
+      "name": "Amorphage Sloth",
+      "limit": 0,
+      "passcodes": [
+        32687071
+      ],
+      "local_name": "无形噬体·怠惰"
+    },
+    {
+      "konami_id": 12303,
+      "name": "Amorphage Goliath",
+      "limit": 0,
+      "passcodes": [
+        69072185
+      ],
+      "local_name": "无形噬体·虚饰"
+    },
+    {
+      "konami_id": 12321,
+      "name": "Crystal Wing Synchro Dragon",
+      "limit": 0,
+      "passcodes": [
+        50954680
+      ],
+      "local_name": "水晶翼同调龙"
+    },
+    {
+      "konami_id": 12412,
+      "name": "Blackwing - Gofu the Vague Shadow",
+      "limit": 0,
+      "passcodes": [
+        9929398
+      ],
+      "local_name": "黑羽-胧影之业风"
+    },
+    {
+      "konami_id": 12433,
+      "name": "Block Dragon",
+      "limit": 0,
+      "passcodes": [
+        94689206
+      ],
+      "local_name": "积木龙"
+    },
+    {
+      "konami_id": 12441,
+      "name": "Fairy Tail - Snow",
+      "limit": 1,
+      "passcodes": [
+        55623480
+      ],
+      "local_name": "妖精传姬-白雪"
+    },
+    {
+      "konami_id": 12466,
+      "name": "Magical Mid-Breaker Field",
+      "limit": 1,
+      "passcodes": [
+        71650854
+      ],
+      "local_name": "半魔导带域"
+    },
+    {
+      "konami_id": 12668,
+      "name": "Dimensional Barrier",
+      "limit": 0,
+      "passcodes": [
+        83326048
+      ],
+      "local_name": "次元障壁"
+    },
+    {
+      "konami_id": 12749,
+      "name": "Zoodiac Ratpier",
+      "limit": 1,
+      "passcodes": [
+        78872731
+      ],
+      "local_name": "十二兽 鼠骑"
+    },
+    {
+      "konami_id": 12763,
+      "name": "Miscellaneousaurus",
+      "limit": 1,
+      "passcodes": [
+        38572779
+      ],
+      "local_name": "幻创之混种恐龙"
+    },
+    {
+      "konami_id": 12786,
+      "name": "Zoodiac Broadbull",
+      "limit": 0,
+      "passcodes": [
+        85115440
+      ],
+      "local_name": "十二兽 牛犄"
+    },
+    {
+      "konami_id": 12801,
+      "name": "That Grass Looks Greener",
+      "limit": 1,
+      "passcodes": [
+        11110587
+      ],
+      "local_name": "邻家割草"
+    },
+    {
+      "konami_id": 12825,
+      "name": "SPYRAL Master Plan",
+      "limit": 0,
+      "passcodes": [
+        91258852
+      ],
+      "local_name": "秘旋谍-高雅女士"
+    },
+    {
+      "konami_id": 12900,
+      "name": "Harpie's Feather Storm",
+      "limit": 0,
+      "passcodes": [
+        87639778
+      ],
+      "local_name": "鹰身女妖的羽毛吹雪"
+    },
+    {
+      "konami_id": 12906,
+      "name": "Astrograph Sorcerer",
+      "limit": 1,
+      "passcodes": [
+        76794549
+      ],
+      "local_name": "宙读之魔术士"
+    },
+    {
+      "konami_id": 12960,
+      "name": "True King of All Calamities",
+      "limit": 0,
+      "passcodes": [
+        88581108
+      ],
+      "local_name": "真龙皇 法·王·兽"
+    },
+    {
+      "konami_id": 12978,
+      "name": "Set Rotation",
+      "limit": 1,
+      "passcodes": [
+        73468603
+      ],
+      "local_name": "舞台旋转"
+    },
+    {
+      "konami_id": 13077,
+      "name": "Supreme King Dragon Starving Venom",
+      "limit": 0,
+      "passcodes": [
+        43387895
+      ],
+      "local_name": "霸王眷龙 凶饿毒"
+    },
+    {
+      "konami_id": 13081,
+      "name": "D/D/D Wave High King Caesar",
+      "limit": 0,
+      "passcodes": [
+        79559912
+      ],
+      "local_name": "DDD 怒涛大王 决策凯撒"
+    },
+    {
+      "konami_id": 13163,
+      "name": "Number 41: Bagooska the Terribly Tired Tapir",
+      "limit": 0,
+      "passcodes": [
+        90590303
+      ],
+      "local_name": "No.41 泥睡魔兽 睡梦貘"
+    },
+    {
+      "konami_id": 13166,
+      "name": "Number 89: Diablosis the Mind Hacker",
+      "limit": 0,
+      "passcodes": [
+        95474755
+      ],
+      "local_name": "No.89 电脑兽 系统破坏神"
+    },
+    {
+      "konami_id": 13346,
+      "name": "Linkuriboh",
+      "limit": 1,
+      "passcodes": [
+        41999284
+      ],
+      "local_name": "连接栗子球"
+    },
+    {
+      "konami_id": 13398,
+      "name": "Artifact Mjollnir",
+      "limit": 0,
+      "passcodes": [
+        80237445
+      ],
+      "local_name": "古遗物-雷神锤"
+    },
+    {
+      "konami_id": 13419,
+      "name": "Saryuja Skull Dread",
+      "limit": 0,
+      "passcodes": [
+        74997493
+      ],
+      "local_name": "锁龙蛇-骷髅四面鬼"
+    },
+    {
+      "konami_id": 13447,
+      "name": "There Can Be Only One",
+      "limit": 0,
+      "passcodes": [
+        24207889
+      ],
+      "local_name": "千查万别"
+    },
+    {
+      "konami_id": 13492,
+      "name": "Curious, the Lightsworn Dominion",
+      "limit": 0,
+      "passcodes": [
+        98095162
+      ],
+      "local_name": "光道宰制者 基里奥斯"
+    },
+    {
+      "konami_id": 13500,
+      "name": "Isolde, Two Tales of the Noble Knights",
+      "limit": 0,
+      "passcodes": [
+        59934749
+      ],
+      "local_name": "圣骑士的追想 伊索德"
+    },
+    {
+      "konami_id": 13507,
+      "name": "Heavymetalfoes Electrumite",
+      "limit": 0,
+      "passcodes": [
+        24094258
+      ],
+      "local_name": "刚炼装勇士·银金公主"
+    },
+    {
+      "konami_id": 13508,
+      "name": "Crystron Halqifibrax",
+      "limit": 0,
+      "passcodes": [
+        50588353
+      ],
+      "local_name": "水晶机巧-继承玻纤"
+    },
+    {
+      "konami_id": 13554,
+      "name": "Summon Sorceress",
+      "limit": 1,
+      "passcodes": [
+        61665245
+      ],
+      "local_name": "召唤女巫"
+    },
+    {
+      "konami_id": 13597,
+      "name": "Knightmare Mermaid",
+      "limit": 0,
+      "passcodes": [
+        3679218
+      ],
+      "local_name": "梦幻崩影·人鱼"
+    },
+    {
+      "konami_id": 13598,
+      "name": "Knightmare Goblin",
+      "limit": 0,
+      "passcodes": [
+        39064822
+      ],
+      "local_name": "梦幻崩影·哥布林"
+    },
+    {
+      "konami_id": 13602,
+      "name": "Knightmare Gryphon",
+      "limit": 0,
+      "passcodes": [
+        65330383
+      ],
+      "local_name": "梦幻崩影·狮鹫"
+    },
+    {
+      "konami_id": 13616,
+      "name": "Sekka's Light",
+      "limit": 1,
+      "passcodes": [
+        24940422
+      ],
+      "local_name": "雪花之光"
+    },
+    {
+      "konami_id": 13619,
+      "name": "Called by the Grave",
+      "limit": 0,
+      "passcodes": [
+        24224830
+      ],
+      "local_name": "墓穴的指名者"
+    },
+    {
+      "konami_id": 13622,
+      "name": "Red Reboot",
+      "limit": 0,
+      "passcodes": [
+        23002292
+      ],
+      "local_name": "红色重启"
+    },
+    {
+      "konami_id": 13671,
+      "name": "Sky Striker Mobilize - Engage!",
+      "limit": 2,
+      "passcodes": [
+        63166095
+      ],
+      "local_name": "闪刀起动-交闪"
+    },
+    {
+      "konami_id": 13674,
+      "name": "Sky Striker Mecha - Hornet Drones",
+      "limit": 1,
+      "passcodes": [
+        52340444
+      ],
+      "local_name": "闪刀机-大黄蜂浮游单元"
+    },
+    {
+      "konami_id": 13710,
+      "name": "F.A. Dawn Dragster",
+      "limit": 0,
+      "passcodes": [
+        33158448
+      ],
+      "local_name": "方程式运动员 电光赛道名将"
+    },
+    {
+      "konami_id": 13764,
+      "name": "Reprodocus",
+      "limit": 0,
+      "passcodes": [
+        34989413
+      ],
+      "local_name": "复制梁龙"
+    },
+    {
+      "konami_id": 13814,
+      "name": "Slash Draw",
+      "limit": 1,
+      "passcodes": [
+        71344451
+      ],
+      "local_name": "一击必杀！居合抽卡"
+    },
+    {
+      "konami_id": 13824,
+      "name": "Number 67: Pair-a-Dice Smasher",
+      "limit": 0,
+      "passcodes": [
+        35772782
+      ],
+      "local_name": "No.67 平行骰子天堂锤手"
+    },
+    {
+      "konami_id": 13836,
+      "name": "Topologic Gumblar Dragon",
+      "limit": 0,
+      "passcodes": [
+        22593417
+      ],
+      "local_name": "拓扑篡改感染龙"
+    },
+    {
+      "konami_id": 14114,
+      "name": "Borreload Savage Dragon",
+      "limit": 0,
+      "passcodes": [
+        27548199
+      ],
+      "local_name": "装弹枪管狞猛龙"
+    },
+    {
+      "konami_id": 14128,
+      "name": "Guardragon Elpy",
+      "limit": 0,
+      "passcodes": [
+        86148577
+      ],
+      "local_name": "守护龙 厄尔庇"
+    },
+    {
+      "konami_id": 14130,
+      "name": "Guardragon Agarpain",
+      "limit": 0,
+      "passcodes": [
+        59537380
+      ],
+      "local_name": "守护龙 阿迦佩因"
+    },
+    {
+      "konami_id": 14314,
+      "name": "Mystic Mine",
+      "limit": 0,
+      "passcodes": [
+        76375976
+      ],
+      "local_name": "魔钟洞"
+    },
+    {
+      "konami_id": 14337,
+      "name": "Superheavy Samurai Scarecrow",
+      "limit": 0,
+      "passcodes": [
+        33918636
+      ],
+      "local_name": "超重武者 案山子-C"
+    },
+    {
+      "konami_id": 14496,
+      "name": "Apollousa, Bow of the Goddess",
+      "limit": 0,
+      "passcodes": [
+        4280258
+      ],
+      "local_name": "召命之神弓-阿波罗萨"
+    },
+    {
+      "konami_id": 14564,
+      "name": "Number 60: Dugares the Timeless",
+      "limit": 0,
+      "passcodes": [
+        66011101
+      ],
+      "local_name": "No.60 刻不知之杜加雷斯"
+    },
+    {
+      "konami_id": 14627,
+      "name": "Crossout Designator",
+      "limit": 0,
+      "passcodes": [
+        65681983
+      ],
+      "local_name": "抹杀之指名者"
+    },
+    {
+      "konami_id": 14721,
+      "name": "Striker Dragon",
+      "limit": 1,
+      "passcodes": [
+        73539069
+      ],
+      "local_name": "主动撞针龙"
+    },
+    {
+      "konami_id": 14740,
+      "name": "Dimension Shifter",
+      "limit": 0,
+      "passcodes": [
+        91800273
+      ],
+      "local_name": "次元吸引者"
+    },
+    {
+      "konami_id": 14856,
+      "name": "Cross-Sheep",
+      "limit": 0,
+      "passcodes": [
+        50277355
+      ],
+      "local_name": "交织绵羊"
+    },
+    {
+      "konami_id": 14906,
+      "name": "Magicians' Souls",
+      "limit": 0,
+      "passcodes": [
+        97631303
+      ],
+      "local_name": "魔术师双魂"
+    },
+    {
+      "konami_id": 14932,
+      "name": "Union Carrier",
+      "limit": 0,
+      "passcodes": [
+        83152482
+      ],
+      "local_name": "同盟运输车"
+    },
+    {
+      "konami_id": 14935,
+      "name": "Simorgh, Bird of Sovereignty",
+      "limit": 0,
+      "passcodes": [
+        72330894
+      ],
+      "local_name": "王神鸟 斯摩夫"
+    },
+    {
+      "konami_id": 14940,
+      "name": "Mecha Phantom Beast Auroradon",
+      "limit": 0,
+      "passcodes": [
+        44097050
+      ],
+      "local_name": "幻兽机 曙光女神百头龙"
+    },
+    {
+      "konami_id": 14944,
+      "name": "Predaplant Verte Anaconda",
+      "limit": 0,
+      "passcodes": [
+        70369116
+      ],
+      "local_name": "捕食植物 食虫粉衣凤梨森蚺"
+    },
+    {
+      "konami_id": 14952,
+      "name": "Red-Eyes Dark Dragoon",
+      "limit": 0,
+      "passcodes": [
+        37818794
+      ],
+      "local_name": "超魔导龙骑士-真红眼龙骑士"
+    },
+    {
+      "konami_id": 14994,
+      "name": "Archnemeses Protos",
+      "limit": 0,
+      "passcodes": [
+        6728559
+      ],
+      "local_name": "大星义初始龙"
+    },
+    {
+      "konami_id": 15034,
+      "name": "Splash Mage",
+      "limit": 0,
+      "passcodes": [
+        59859086
+      ],
+      "local_name": "飞溅闪屏法师"
+    },
+    {
+      "konami_id": 15035,
+      "name": "Linkross",
+      "limit": 0,
+      "passcodes": [
+        85243784
+      ],
+      "local_name": "连接十字"
+    },
+    {
+      "konami_id": 15277,
+      "name": "Chaos Ruler, the Chaotic Magical Dragon",
+      "limit": 0,
+      "passcodes": [
+        3040496
+      ],
+      "local_name": "混沌魔龙 混沌支配者"
+    },
+    {
+      "konami_id": 15296,
+      "name": "Triple Tactics Talent",
+      "limit": 0,
+      "passcodes": [
+        25311006
+      ],
+      "local_name": "三战之才"
+    },
+    {
+      "konami_id": 15472,
+      "name": "Toon Bookmark",
+      "limit": 1,
+      "passcodes": [
+        91500017
+      ],
+      "local_name": "卡通书签"
+    },
+    {
+      "konami_id": 15478,
+      "name": "Chaos Space",
+      "limit": 1,
+      "passcodes": [
+        99266988
+      ],
+      "local_name": "混沌领域"
+    },
+    {
+      "konami_id": 15528,
+      "name": "Prank-Kids Meow-Meow-Mu",
+      "limit": 0,
+      "passcodes": [
+        25725326
+      ],
+      "local_name": "调皮宝贝喵喵猫"
+    },
+    {
+      "konami_id": 15756,
+      "name": "Pot of Prosperity",
+      "limit": 1,
+      "passcodes": [
+        84211599
+      ],
+      "local_name": "金满而谦虚之壶"
+    },
+    {
+      "konami_id": 15861,
+      "name": "Sunavalon Dryas",
+      "limit": 1,
+      "passcodes": [
+        93896655
+      ],
+      "local_name": "圣天树之幼精"
+    },
+    {
+      "konami_id": 15866,
+      "name": "Sunvine Healer",
+      "limit": 1,
+      "passcodes": [
+        65563871
+      ],
+      "local_name": "圣蔓之治愈者"
+    },
+    {
+      "konami_id": 15994,
+      "name": "Albion the Branded Dragon",
+      "limit": 0,
+      "passcodes": [
+        87746184
+      ],
+      "local_name": "烙印龙 白界龙"
+    },
+    {
+      "konami_id": 16243,
+      "name": "Branded Opening",
+      "limit": 1,
+      "passcodes": [
+        36637374
+      ],
+      "local_name": "烙印开幕"
+    },
+    {
+      "konami_id": 16256,
+      "name": "Synchro Overtake",
+      "limit": 1,
+      "passcodes": [
+        99243014
+      ],
+      "local_name": "同调超车"
+    },
+    {
+      "konami_id": 16386,
+      "name": "Baronne de Fleur",
+      "limit": 0,
+      "passcodes": [
+        84815190
+      ],
+      "local_name": "鲜花女男爵"
+    },
+    {
+      "konami_id": 16541,
+      "name": "Branded in High Spirits",
+      "limit": 1,
+      "passcodes": [
+        29948294
+      ],
+      "local_name": "烙印的气炎"
+    },
+    {
+      "konami_id": 17066,
+      "name": "Branded Fusion",
+      "limit": 1,
+      "passcodes": [
+        44362883
+      ],
+      "local_name": "烙印融合"
+    },
+    {
+      "konami_id": 17414,
+      "name": "Tearlaments Merrli",
+      "limit": 1,
+      "passcodes": [
+        74078255
+      ],
+      "local_name": "珠泪哀歌族·梅洛人鱼"
+    },
+    {
+      "konami_id": 17415,
+      "name": "Tearlaments Scheiren",
+      "limit": 1,
+      "passcodes": [
+        572850
+      ],
+      "local_name": "珠泪哀歌族·塞壬人鱼"
+    },
+    {
+      "konami_id": 17416,
+      "name": "Tearlaments Havnis",
+      "limit": 1,
+      "passcodes": [
+        37961969
+      ],
+      "local_name": "珠泪哀歌族·小美人鱼"
+    },
+    {
+      "konami_id": 17430,
+      "name": "Mathmech Circular",
+      "limit": 1,
+      "passcodes": [
+        36521307
+      ],
+      "local_name": "斩机 圆武"
+    },
+    {
+      "konami_id": 17444,
+      "name": "Tearlaments Kitkallos",
+      "limit": 0,
+      "passcodes": [
+        92731385
+      ],
+      "local_name": "珠泪哀歌族·水仙女人鱼"
+    },
+    {
+      "konami_id": 17451,
+      "name": "Spright Elf",
+      "limit": 0,
+      "passcodes": [
+        27381364
+      ],
+      "local_name": "卫星闪灵·淘气精灵"
+    },
+    {
+      "konami_id": 17472,
+      "name": "Branded Expulsion",
+      "limit": 0,
+      "passcodes": [
+        1041278
+      ],
+      "local_name": "分离的烙印"
+    },
+    {
+      "konami_id": 17603,
+      "name": "Keldo the Sacred Protector",
+      "limit": 1,
+      "passcodes": [
+        63542003
+      ],
+      "local_name": "宿神像 凯尔多"
+    },
+    {
+      "konami_id": 17604,
+      "name": "Mudora the Sword Oracle",
+      "limit": 1,
+      "passcodes": [
+        99937011
+      ],
+      "local_name": "剑神官 姆多拉"
+    },
+    {
+      "konami_id": 17605,
+      "name": "Kelbek the Ancient Vanguard",
+      "limit": 0,
+      "passcodes": [
+        25926710
+      ],
+      "local_name": "古尖兵 凯尔柏克"
+    },
+    {
+      "konami_id": 17606,
+      "name": "Agido the Ancient Sentinel",
+      "limit": 0,
+      "passcodes": [
+        62320425
+      ],
+      "local_name": "古卫兵 阿基多"
+    },
+    {
+      "konami_id": 17726,
+      "name": "Pharaonic Advent",
+      "limit": 0,
+      "passcodes": [
+        23099524
+      ],
+      "local_name": "法老的降临"
+    },
+    {
+      "konami_id": 17762,
+      "name": "Bystial Magnamhut",
+      "limit": 1,
+      "passcodes": [
+        33854624
+      ],
+      "local_name": "深渊之兽 玛格巨龙"
+    },
+    {
+      "konami_id": 17764,
+      "name": "Bystial Druiswurm",
+      "limit": 1,
+      "passcodes": [
+        6637331
+      ],
+      "local_name": "深渊之兽 德鲁伊鳞虫"
+    },
+    {
+      "konami_id": 18191,
+      "name": "Kashtira Arise-Heart",
+      "limit": 0,
+      "passcodes": [
+        48626373
+      ],
+      "local_name": "俱舍怒威族·阿莱斯哈特"
+    },
+    {
+      "konami_id": 18511,
+      "name": "Protectcode Talker",
+      "limit": 0,
+      "passcodes": [
+        58036229
+      ],
+      "local_name": "保护码语者"
+    },
+    {
+      "konami_id": 18524,
+      "name": "Purrely Sleepy Memory",
+      "limit": 2,
+      "passcodes": [
+        21347668
+      ],
+      "local_name": "纯爱妖精瞌睡回忆"
+    },
+    {
+      "konami_id": 18664,
+      "name": "Link Decoder",
+      "limit": 0,
+      "passcodes": [
+        30342076
+      ],
+      "local_name": "连接解码员"
+    },
+    {
+      "konami_id": 19027,
+      "name": "Bonfire",
+      "limit": 1,
+      "passcodes": [
+        85106525
+      ],
+      "local_name": "篝火"
+    },
+    {
+      "konami_id": 19199,
+      "name": "Original Sinful Spoils - Snake-Eye",
+      "limit": 0,
+      "passcodes": [
+        89023486
+      ],
+      "local_name": "原罪宝-蛇眼"
+    },
+    {
+      "konami_id": 19859,
+      "name": "Tenpai Dragon Chundra",
+      "limit": 1,
+      "passcodes": [
+        91810826
+      ],
+      "local_name": "天杯龙 中龙"
+    },
+    {
+      "konami_id": 19886,
+      "name": "Varudras, the Final Bringer of the End Times",
+      "limit": 0,
+      "passcodes": [
+        70636044
+      ],
+      "local_name": "终戒超兽-武尔德拉斯"
+    },
+    {
+      "konami_id": 19900,
+      "name": "Sangen Summoning",
+      "limit": 1,
+      "passcodes": [
+        30336082
+      ],
+      "local_name": "杯满的灿幻庄"
+    },
+    {
+      "konami_id": 19901,
+      "name": "Sangen Kaimen",
+      "limit": 1,
+      "passcodes": [
+        66730191
+      ],
+      "local_name": "灿幻开门"
+    },
+    {
+      "konami_id": 19932,
+      "name": "Moon of the Closed Heaven",
+      "limit": 0,
+      "passcodes": [
+        71818935
+      ],
+      "local_name": "闭锁天之月"
+    },
+    {
+      "konami_id": 20037,
+      "name": "Phantom of Yubel",
+      "limit": 1,
+      "passcodes": [
+        80453041
+      ],
+      "local_name": "于贝尔幻影"
+    },
+    {
+      "konami_id": 20214,
+      "name": "Fiendsmith's Lacrima",
+      "limit": 1,
+      "passcodes": [
+        46640168
+      ],
+      "local_name": "刻魔 落泪之日"
+    },
+    {
+      "konami_id": 20222,
+      "name": "CXyz Gimmick Puppet Fanatix Machinix",
+      "limit": 0,
+      "passcodes": [
+        3685372
+      ],
+      "local_name": "混沌超量 机关傀儡-机械降临的粉丝狂热"
+    },
+    {
+      "konami_id": 20427,
+      "name": "Aerial Eater",
+      "limit": 0,
+      "passcodes": [
+        28143384
+      ],
+      "local_name": "大气吸收者"
+    },
+    {
+      "konami_id": 20506,
+      "name": "Azamina Ilia Silvia",
+      "limit": 0,
+      "passcodes": [
+        46396218
+      ],
+      "local_name": "背信圣徒 森厄狼母"
+    },
+    {
+      "konami_id": 20572,
+      "name": "Sword Ryzeal",
+      "limit": 2,
+      "passcodes": [
+        35844557
+      ],
+      "local_name": "剑式阴极雷火沸动机"
+    },
+    {
+      "konami_id": 20574,
+      "name": "Ice Ryzeal",
+      "limit": 2,
+      "passcodes": [
+        8633261
+      ],
+      "local_name": "内燃雷火沸动机"
+    },
+    {
+      "konami_id": 20575,
+      "name": "Ext Ryzeal",
+      "limit": 1,
+      "passcodes": [
+        34022970
+      ],
+      "local_name": "外燃雷火沸动机"
+    },
+    {
+      "konami_id": 20578,
+      "name": "Ryzeal Detonator",
+      "limit": 1,
+      "passcodes": [
+        34909328
+      ],
+      "local_name": "雷火沸动死旋爆震机"
+    },
+    {
+      "konami_id": 20582,
+      "name": "Maliss <P> White Rabbit",
+      "limit": 1,
+      "passcodes": [
+        69272449
+      ],
+      "local_name": "码丽丝<兵卒>白兔"
+    },
+    {
+      "konami_id": 20584,
+      "name": "Maliss <P> Dormouse",
+      "limit": 1,
+      "passcodes": [
+        32061192
+      ],
+      "local_name": "码丽丝<兵卒>睡鼠"
+    },
+    {
+      "konami_id": 20586,
+      "name": "Maliss <Q> White Binder",
+      "limit": 0,
+      "passcodes": [
+        95454996
+      ],
+      "local_name": "码丽丝<王后>白棋捆绑"
+    },
+    {
+      "konami_id": 20588,
+      "name": "Maliss in Underground",
+      "limit": 2,
+      "passcodes": [
+        68337209
+      ],
+      "local_name": "码丽丝梦游地下界"
+    },
+    {
+      "konami_id": 21349,
+      "name": "Ame no Habakiri no Mitsurugi",
+      "limit": 0,
+      "passcodes": [
+        13332685
+      ],
+      "local_name": "天羽羽斩之巳剑"
+    },
+    {
+      "konami_id": 21354,
+      "name": "Dracotail Lukias",
+      "limit": 2,
+      "passcodes": [
+        75003700
+      ],
+      "local_name": "星辰枪手 巨蟹魔"
+    },
+    {
+      "konami_id": 21358,
+      "name": "Dracotail Mululu",
+      "limit": 1,
+      "passcodes": [
+        7375867
+      ],
+      "local_name": "星辰龙 天蝎龙"
+    },
+    {
+      "konami_id": 21359,
+      "name": "Dracotail Arthalion",
+      "limit": 2,
+      "passcodes": [
+        33760966
+      ],
+      "local_name": "星辰爪龙 巨蟹摩羯龙魔"
+    },
+    {
+      "konami_id": 21361,
+      "name": "Ketu Dracotail",
+      "limit": 1,
+      "passcodes": [
+        6153210
+      ],
+      "local_name": "计都星辰"
+    },
+    {
+      "konami_id": 21362,
+      "name": "Rahu Dracotail",
+      "limit": 1,
+      "passcodes": [
+        32548318
+      ],
+      "local_name": "罗睺星辰"
+    },
+    {
+      "konami_id": 21365,
+      "name": "Cupsy☆Yummy",
+      "limit": 1,
+      "passcodes": [
+        31425736
+      ],
+      "local_name": "奶油蛋糕杯猫☆味美喵"
+    },
+    {
+      "konami_id": 21368,
+      "name": "Cupsy★Yummy Way",
+      "limit": 0,
+      "passcodes": [
+        31603289
+      ],
+      "local_name": "奶油蛋糕杯猫★味美喵奖品"
+    },
+    {
+      "konami_id": 21371,
+      "name": "Yummy★Snatchy",
+      "limit": 1,
+      "passcodes": [
+        30581601
+      ],
+      "local_name": "味美喵★点心抓取猫"
+    },
+    {
+      "konami_id": 21377,
+      "name": "K9-66a Jokul",
+      "limit": 1,
+      "passcodes": [
+        28642461
+      ],
+      "local_name": "K9-66a号 霜妖"
+    },
+    {
+      "konami_id": 21385,
+      "name": "\"A Case for K9\"",
+      "limit": 1,
+      "passcodes": [
+        80181649
+      ],
+      "local_name": "“K9案件”"
+    },
+    {
+      "konami_id": 21433,
+      "name": "Vanquish Soul Hollie Sue",
+      "limit": 1,
+      "passcodes": [
+        93156774
+      ],
+      "local_name": "征服斗魂 霍丽·苏"
+    },
+    {
+      "konami_id": 21791,
+      "name": "K9-04 Noroi",
+      "limit": 0,
+      "passcodes": [
+        47960073
+      ],
+      "local_name": "K9-04号 咒"
+    },
+    {
+      "konami_id": 21827,
+      "name": "Radiant Typhoon Chant",
+      "limit": 1,
+      "passcodes": [
+        67115133
+      ],
+      "local_name": "绚岚之献咏"
+    },
+    {
+      "konami_id": 22117,
+      "name": "Elfnote Tinia",
+      "limit": 0,
+      "passcodes": [
+        59581480
+      ],
+      "local_name": "耀圣之波诗 狄娜"
+    },
+    {
+      "konami_id": 22531,
+      "name": "Kewl Tune Rotary",
+      "limit": 0,
+      "passcodes": [
+        17209452
+      ],
+      "local_name": "杀手级调整曲·旋钮手"
+    },
+    {
+      "konami_id": 22559,
+      "name": "Charmer Quartet in Bloom",
+      "limit": 0,
+      "passcodes": [
+        27519978
+      ],
+      "local_name": "四花缭乱之灵使"
+    },
+    {
+      "konami_id": 22565,
+      "name": "Prohibited Power Patron Portal - Terminus",
+      "limit": 1,
+      "passcodes": [
+        25661743
+      ],
+      "local_name": "绝解的狱神门-忒耳弥努斯"
+    },
+    {
+      "konami_id": 22743,
+      "name": "Perfectron Hydradrive Dragon",
+      "limit": 1,
+      "passcodes": [
+        13203964
+      ],
+      "local_name": "完美电子多元驱动蛇·神龙"
+    },
+    {
+      "konami_id": 22953,
+      "name": "Griffoh",
+      "limit": 1,
+      "passcodes": [
+        97462632
+      ],
+      "local_name": "栗球兽卫"
+    },
+    {
+      "konami_id": 22992,
+      "name": "Zenna's Deceiving Doll Maidens",
+      "limit": 0,
+      "passcodes": [
+        7594154
+      ],
+      "local_name": "禅那之追傩仪姬"
+    }
+  ]
+}
